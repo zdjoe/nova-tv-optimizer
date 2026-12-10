@@ -1,0 +1,9 @@
+{
+  "name": "NOVA TV Optimizer",
+  "short_name": "NOVA TV",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080a15",
+  "theme_color": "#090b18",
+  "description": "TV and PS5 picture setup companion"
+}

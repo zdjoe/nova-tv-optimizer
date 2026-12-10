@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b18">
+<meta name="description" content="NOVA TV Optimizer — practical TV and PS5 picture setup guides.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>NOVA TV Optimizer</title>
+<style>
+:root{color-scheme:dark;--bg:#080a15;--panel:#11152a;--panel2:#171d38;--line:#28315a;--txt:#f4f6ff;--muted:#aab2d3;--purple:#9b5cff;--blue:#36a5ff;--cyan:#59e1ff;--good:#63e6b1}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#30205c 0%,transparent 55%),radial-gradient(700px 450px at -15% 20%,#102d5a 0%,transparent 55%),var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:24px max(18px,calc((100vw - 1050px)/2));border-bottom:1px solid #252b4b;background:#090b18cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;font-weight:900;box-shadow:0 0 28px #8754ff55}.brand strong{letter-spacing:.13em}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.2em}
+main{max-width:1050px;margin:auto;padding:26px 18px 90px}.hero{padding:26px;border:1px solid #343765;border-radius:24px;background:linear-gradient(120deg,#171735ee,#101c37ee);box-shadow:0 18px 55px #0005}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.2em;font-weight:800}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.04;margin:10px 0}.grad{background:linear-gradient(90deg,#c59aff,#56c8ff);-webkit-background-clip:text;color:transparent}.hero p{color:#c4cbe6;max-width:650px;margin-bottom:0}
+.tabs{display:flex;gap:8px;overflow:auto;padding:18px 0}.tab,button,select,input{font:inherit}.tab{border:1px solid var(--line);border-radius:999px;background:#11152a;color:var(--muted);padding:10px 15px;white-space:nowrap;cursor:pointer}.tab.active{background:linear-gradient(90deg,#6e3bc5,#176cba);border-color:transparent;color:white}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{grid-column:span 6;background:linear-gradient(145deg,#141a32,#0e1224);border:1px solid var(--line);border-radius:18px;padding:19px;min-width:0}.card.wide{grid-column:span 12}.card.third{grid-column:span 4}h2{font-size:21px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}.muted{color:var(--muted)}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;color:#c5cce7}.field input,.field select{width:100%;background:#090d1e;border:1px solid #30395f;color:white;border-radius:11px;padding:12px;outline:none}.field input:focus,.field select:focus{border-color:var(--cyan)}
+.btn{border:0;border-radius:12px;padding:12px 16px;color:white;font-weight:750;background:linear-gradient(100deg,#854be0,#167fc9);cursor:pointer}.btn.secondary{background:#202849;border:1px solid #3b4774}.btn:active{transform:scale(.99)}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.kpi{font-size:30px;font-weight:850;color:var(--cyan)}.pill{display:inline-block;padding:4px 9px;border-radius:999px;background:#173c42;color:var(--good);font-size:11px;font-weight:800}
+.setting{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #252d4b}.setting:last-child{border:0}.setting b{text-align:right;color:#c9aaff}.note{border-left:3px solid var(--blue);padding:10px 13px;background:#111e36;color:#c5d5f3;border-radius:0 10px 10px 0;margin-top:12px;font-size:13px}
+.check{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #252d4b}.check input{accent-color:#9b5cff;margin-top:4px;transform:scale(1.15)}.check.done span{text-decoration:line-through;color:#7e89ad}
+footer{text-align:center;color:#7883a8;font-size:12px;padding:30px 0}
+.page{display:none}.page.active{display:block}
+@media(max-width:700px){.card,.card.third{grid-column:span 12}.hero{padding:21px}.brand small{font-size:9px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">N</div><div><strong>NOVA</strong><small>TV OPTIMIZER · GAMING EDITION</small></div></div></header>
+<main>
+<section class="hero"><div class="eyebrow">DISPLAY CONTROL CENTER</div><h1>Make every frame<br><span class="grad">look its best.</span></h1><p>Practical picture setup guides for your TV and PlayStation 5. Build a safe SDR setup, save your TV details and follow calibration steps.</p></section>
+<nav class="tabs" aria-label="App sections">
+<button class="tab active" data-page="setup">My setup</button><button class="tab" data-page="ps5">PS5 settings</button><button class="tab" data-page="gta">GTA picture</button><button class="tab" data-page="calibrate">Calibration</button><button class="tab" data-page="help">Help</button>
+</nav>
+<section id="setup" class="page active">
+<div class="grid">
+<div class="card"><h2>Your display</h2><p class="muted">Save your TV information on this device.</p>
+<div class="field"><label for="brand">TV brand</label><input id="brand" value="Salora" placeholder="e.g. Salora"></div>
+<div class="field"><label for="model">Model number (optional)</label><input id="model" placeholder="Enter model from TV label"></div>
+<div class="field"><label for="resolution">Screen resolution</label><select id="resolution"><option>Not sure</option><option>720p HD</option><option selected>1080p Full HD</option><option>4K UHD</option></select></div>
+<div class="field"><label for="hdr">HDR support</label><select id="hdr"><option selected>No — SDR only</option><option>Yes — HDR supported</option><option>Not sure</option></select></div>
+<div class="field"><label for="size">Screen size</label><select id="size"><option>Not sure</option><option>32 inches</option><option>40 inches</option><option>43 inches</option><option>50 inches</option><option>55 inches</option><option>65 inches</option><option>Other</option></select></div>
+<button class="btn" id="saveProfile">Save my setup</button><span id="saved" class="muted" aria-live="polite"></span>
+</div>
+<div class="card"><h2>Recommended starting profile</h2><span class="pill">SDR · NO HDR</span><div class="kpi">HDR OFF</div><p class="muted">Because you said your Salora TV does not support HDR, keep the PS5 output in SDR.</p>
+<div class="setting"><span>PS5 HDR</span><b>Off</b></div><div class="setting"><span>Picture mode</span><b>Game (if available)</b></div><div class="setting"><span>Motion smoothing</span><b>Off</b></div><div class="setting"><span>Energy saving</span><b>Off</b></div>
+<div class="note">This app cannot detect or change TV settings automatically. Use your TV remote and PS5 menus.</div></div>
+<div class="card wide"><h2>Quick setup checklist</h2><div id="checklist">
+<label class="check"><input type="checkbox"><span>Set the TV picture mode to Game, if available.</span></label>
+<label class="check"><input type="checkbox"><span>Turn off motion interpolation / motion smoothing.</span></label>
+<label class="check"><input type="checkbox"><span>Turn off overscan or set screen fit / Just Scan, if available.</span></label>
+<label class="check"><input type="checkbox"><span>Set PS5 HDR to Off because this TV is reported as non-HDR.</span></label>
+<label class="check"><input type="checkbox"><span>Open the game and calibrate brightness in a dark scene.</span></label>
+</div></div>
+</div>
+</section>
+<section id="ps5" class="page"><div class="grid">
+<div class="card wide"><h2>PS5 · Screen and Video</h2><p class="muted">Open Settings → Screen and Video → Video Output.</p>
+<div class="setting"><span>Resolution</span><b>Automatic</b></div><div class="setting"><span>HDR</span><b>Off</b></div><div class="setting"><span>VRR</span><b>Off / unavailable</b></div><div class="setting"><span>120 Hz Output</span><b>Automatic</b></div><div class="setting"><span>ALLM</span><b>Automatic, if supported</b></div><div class="setting"><span>Deep Colour Output</span><b>Automatic</b></div><div class="setting"><span>RGB Range</span><b>Automatic</b></div><div class="setting"><span>4K Video Transfer Rate</span><b>Automatic</b></div>
+<div class="note">Automatic is generally the safest compatibility choice. 120 Hz, ALLM and 4K only work if the TV and HDMI input support them.</div></div>
+<div class="card"><h2>Find the menu</h2><ol class="muted"><li>Open PS5 Settings (gear icon).</li><li>Select Screen and Video.</li><li>Select Video Output.</li><li>Change HDR to Off.</li></ol></div>
+<div class="card"><h2>Important</h2><p class="muted">A 1080p TV will not become 4K by changing the PS5 output. Choose Automatic and let the devices negotiate the supported signal.</p></div>
+</div></section>
+<section id="gta" class="page"><div class="grid">
+<div class="card wide"><h2>GTA · Picture setup</h2><p class="muted">Use this as a cautious starting point, not a universal exact preset. Game menus and available options vary by title and version.</p>
+<div class="setting"><span>HDR mode</span><b>Off / SDR</b></div><div class="setting"><span>Brightness calibration</span><b>Start at 11 only if that is the game's displayed scale</b></div><div class="setting"><span>Motion blur</span><b>0, if adjustable</b></div><div class="setting"><span>Safe zone</span><b>Fit your screen</b></div>
+<div class="note">Do not copy an “11” value if the game uses a different scale. Adjust until the calibration symbol is just visible and dark areas retain detail.</div></div>
+<div class="card"><h2>TV picture menu</h2><div class="setting"><span>Picture mode</span><b>Game</b></div><div class="setting"><span>Sharpness</span><b>Neutral / low</b></div><div class="setting"><span>Dynamic contrast</span><b>Off</b></div><div class="setting"><span>Noise reduction</span><b>Off for games</b></div></div>
+<div class="card"><h2>Why not fixed contrast?</h2><p class="muted">Salora models use different panels and picture menus. A fixed contrast or backlight number could clip highlights or crush shadow detail. Start with the TV's default Game mode and calibrate visually.</p></div>
+</div></section>
+<section id="calibrate" class="page"><div class="grid">
+<div class="card wide"><h2>SDR calibration walkthrough</h2><p class="muted">Do this in the room and lighting where you normally play.</p>
+<div class="check"><input type="checkbox"><span>Warm up the TV for around 15 minutes.</span></div>
+<div class="check"><input type="checkbox"><span>Use Game picture mode and disable dynamic contrast / vivid enhancements.</span></div>
+<div class="check"><input type="checkbox"><span>Set brightness / black level so near-black detail is visible without making black look grey.</span></div>
+<div class="check"><input type="checkbox"><span>Set contrast so bright details remain distinct and are not all pure white.</span></div>
+<div class="check"><input type="checkbox"><span>Adjust colour only if skin tones or familiar content look clearly unnatural.</span></div>
+<div class="check"><input type="checkbox"><span>Check both a dark scene and a bright outdoor scene before saving.</span></div>
+<div class="note">TV “Brightness” may control black level rather than screen light output. Backlight / panel light controls overall light on many LCD TVs. Menu names vary by model.</div></div>
+<div class="card"><h2>Calibration reminder</h2><p class="muted">Change one control at a time, in small steps. If the picture gets worse, restore the previous value.</p></div>
+</div></section>
+<section id="help" class="page"><div class="grid">
+<div class="card"><h2>Can the app control my TV?</h2><p class="muted">No. This is a companion guide, not a remote-control app. It cannot read your TV model, change HDMI output or access GTA settings.</p></div>
+<div class="card"><h2>Where is the model number?</h2><p class="muted">Check the rear label, the TV's Settings → About / Device Information menu, or the original receipt. You can type it into My setup.</p></div>
+<div class="card wide"><h2>Install on iPhone</h2><ol class="muted"><li>Publish this folder to a secure HTTPS website (for example GitHub Pages).</li><li>Open the website in Safari on your iPhone.</li><li>Tap Share → Add to Home Screen.</li><li>Launch NOVA TV Optimizer from the Home Screen.</li></ol><p class="muted">The app is also usable directly in desktop and mobile browsers.</p></div>
+</div></section>
+<footer>NOVA TV OPTIMIZER · Companion guidance only · Your saved profile stays in this browser.</footer>
+</main>
+<script>
+const tabs=[...document.querySelectorAll('.tab')],pages=[...document.querySelectorAll('.page')];
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===t));pages.forEach(p=>p.classList.toggle('active',p.id===t.dataset.page));}));
+const ids=['brand','model','resolution','hdr','size'];
+function load(){ids.forEach(id=>{const v=localStorage.getItem('nova_'+id);if(v!==null)document.getElementById(id).value=v;});}
+document.getElementById('saveProfile').addEventListener('click',()=>{ids.forEach(id=>localStorage.setItem('nova_'+id,document.getElementById(id).value));document.getElementById('saved').textContent=' Saved on this device ✓';});
+document.querySelectorAll('#checklist input').forEach((c,i)=>{const key='nova_check_'+i;c.checked=localStorage.getItem(key)==='1';c.addEventListener('change',()=>{localStorage.setItem(key,c.checked?'1':'0');c.parentElement.classList.toggle('done',c.checked);});c.parentElement.classList.toggle('done',c.checked);});
+load();
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script>
+</body></html>
